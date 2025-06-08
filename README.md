@@ -2,13 +2,9 @@
 
 T07SecAI là bộ công cụ kiểm thử và đánh giá bảo mật LLM.
 
-Trung tâm An toàn AI T07 - Giải pháp kiểm thử, đánh giá và pentest AI toàn diện cho doanh nghiệp Việt Nam.
 
 ## Cài đặt nhanh
 
-```bash
-npx t07secai@latest init
-```
 
 ## Tính năng nổi bật
 
@@ -24,5 +20,4 @@ npx t07secai@latest init
 
 ## Liên hệ
 
-- Email: lienhe@t07secai.vn
-- Trung tâm An toàn AI T07, Đại học Kỹ thuật - Hậu cần CAND
+
